@@ -19,7 +19,7 @@ resource "terraform_data" "bootstrap" {
   connection {
    type        = "ssh"
    user        = "ec2-user"
-   host        = self.private_ip
+   host = aws_instance.catalogue.private_ip
    private_key = file("/home/ec2-user/.ssh/id_rsa")
   }
 
