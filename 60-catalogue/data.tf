@@ -10,8 +10,8 @@ data "aws_ssm_parameter" "vpc_id" {
   name = "/${var.project}/${var.environment}/vpc_id"
 }
 
-data "aws_ssm_parameter" "backend_alb_listerner_arn" {
-  name = "/${var.project}/${var.environment}/backend_alb_listerner_arn"
+data "aws_ssm_parameter" "backend_alb_listener_arn" {
+  name = "/roboshop/dev/backend_alb_listener_arn"
 } 
 
 data "aws_ami" "joindevops" {
