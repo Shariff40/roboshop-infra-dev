@@ -1,5 +1,5 @@
 resource "aws_lb" "frontend" {
-  name               = "${local.common_name}-frontend " #roboshob-dev-frontend
+  name               = "${local.common_name}-frontend" #roboshob-dev-frontend
   internal           = false
   load_balancer_type = "application"
   security_groups    = [local.frontend_alb_sg_id]
