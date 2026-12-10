@@ -55,7 +55,7 @@ resource "aws_cloudfront_distribution" "alb" {
 
   restrictions {
     geo_restriction {
-      restriction_type = "allow"
+      restriction_type = "whitelist"
       locations        = ["US", "GB", "DE", "IN"] # Add more country codes as needed
     }
   }
